@@ -3,3 +3,6 @@ litellm>=1.71.2
 sympy
 fastmcp
 colorama
+python-dotenv
+litellm
+botocore
